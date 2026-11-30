@@ -501,6 +501,7 @@ function DEUTSCH {
         else {
             $HUGÜLTIG = "FAIL"
             $TÜV11 = "FAIL"
+            rm CC.psd1
         }
     }
     catch {
@@ -531,6 +532,7 @@ function DEUTSCH {
         else {
             $HUGÜLTIG = "FAIL"
             $TÜV12 = "FAIL"
+            rm CC.psd1
         }
     }
     catch {
@@ -557,6 +559,7 @@ function DEUTSCH {
         if ($ActualHash -eq $ExpectedHash) {
             $HUGÜLTIG = "PASS"
             $TÜV13 = "PASS"
+            rm CC.psd1
         }
         else {
             $HUGÜLTIG = "FAIL"
@@ -591,6 +594,7 @@ function DEUTSCH {
         else {
             $HUGÜLTIG = "FAIL"
             $TÜV21 = "FAIL"
+            rm CC.psm1
         }
     }
     catch {
@@ -621,6 +625,7 @@ function DEUTSCH {
         else {
             $HUGÜLTIG = "FAIL"
             $TÜV22 = "FAIL"
+            rm CC.psm1
         }
     }
     catch {
@@ -651,6 +656,7 @@ function DEUTSCH {
         else {
             $HUGÜLTIG = "FAIL"
             $TÜV23 = "FAIL"
+            rm CC.psm1
         }
     }
     catch {
@@ -680,6 +686,7 @@ function DEUTSCH {
         else {
             $HUGÜLTIG = "FAIL"
             $TÜV31 = "FAIL"
+            rm Lang.psd1
         }
     }
     catch {
@@ -710,6 +717,7 @@ function DEUTSCH {
         else {
             $HUGÜLTIG = "FAIL"
             $TÜV32 = "FAIL"
+            rm Lang.psd1
         }
     }
     catch {
@@ -740,6 +748,7 @@ function DEUTSCH {
         else {
             $HUGÜLTIG = "FAIL"
             $TÜV33 = "FAIL"
+            rm Lang.psd1
         }
     }
     catch {
